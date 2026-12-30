@@ -1,0 +1,80 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "Priya Nair is at reception for you",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Your visitor is here",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder"
+    },
+    {
+      "type": "ColumnSet",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "Priya Nair",
+              "wrap": true,
+              "weight": "Bolder"
+            },
+            {
+              "type": "TextBlock",
+              "text": "Northwind Traders",
+              "wrap": true,
+              "isSubtle": true,
+              "spacing": "None"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "auto",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "10:52",
+              "wrap": true,
+              "size": "ExtraLarge",
+              "horizontalAlignment": "Right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "Waiting at the front desk, Building B. The meeting is booked for 11:00 in room Lisbon.",
+      "wrap": true
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "On my way",
+      "data": {
+        "answer": "coming"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "10 more minutes",
+      "data": {
+        "answer": "delay"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "I can't come down",
+      "data": {
+        "answer": "cannot"
+      }
+    }
+  ]
+}

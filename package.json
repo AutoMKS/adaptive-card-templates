@@ -1,0 +1,17 @@
+{
+  "name": "adaptive-card-templates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adaptive Card templates for Microsoft Teams and Power Automate",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/test.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "adaptivecards": "3.0.6",
+    "playwright": "1.66.0"
+  }
+}

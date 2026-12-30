@@ -1,0 +1,132 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "June sales: 71% of target with 9 working days left",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "June so far",
+      "wrap": true,
+      "isSubtle": true
+    },
+    {
+      "type": "ColumnSet",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "284,000 EUR",
+              "wrap": true,
+              "size": "ExtraLarge",
+              "weight": "Bolder"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "auto",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "71%",
+              "wrap": true,
+              "size": "ExtraLarge",
+              "color": "Accent"
+            }
+          ],
+          "verticalContentAlignment": "Center"
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "■■■■■■■□□□",
+      "wrap": false,
+      "color": "Accent",
+      "size": "Large",
+      "spacing": "None"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Target 400,000 EUR, 9 working days left",
+      "wrap": true,
+      "spacing": "None",
+      "isSubtle": true
+    },
+    {
+      "type": "ColumnSet",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "North",
+              "wrap": true,
+              "isSubtle": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "121,000",
+              "wrap": true,
+              "weight": "Bolder",
+              "spacing": "None"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "South",
+              "wrap": true,
+              "isSubtle": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "98,000",
+              "wrap": true,
+              "weight": "Bolder",
+              "spacing": "None"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "Online",
+              "wrap": true,
+              "isSubtle": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "65,000",
+              "wrap": true,
+              "weight": "Bolder",
+              "spacing": "None"
+            }
+          ]
+        }
+      ],
+      "separator": true,
+      "spacing": "Medium"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.OpenUrl",
+      "title": "Open the report",
+      "url": "https://app.powerbi.com/"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Shift swap
+
+Asks one colleague to swap a shift, with both shifts side by side.
+
+![Shift swap card](preview.png)
+
+<!-- designer:start -->
+[Open in designer](https://power.automks.com/adaptive-card-designer/#card=eyIkc2NoZW1hIjoiaHR0cDovL2FkYXB0aXZlY2FyZHMuaW8vc2NoZW1hcy9hZGFwdGl2ZS1jYXJkLmpzb24iLCJ0eXBlIjoiQWRhcHRpdmVDYXJkIiwidmVyc2lvbiI6IjEuNCIsImZhbGxiYWNrVGV4dCI6IkxlbmEgYXNrcyBpZiB5b3UgY2FuIHRha2UgaGVyIHNoaWZ0IG9uIEZyaWRheSIsImJvZHkiOlt7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiQ2FuIHlvdSB0YWtlIGEgc2hpZnQ_Iiwid3JhcCI6dHJ1ZSwic2l6ZSI6IkxhcmdlIiwid2VpZ2h0IjoiQm9sZGVyIn0seyJ0eXBlIjoiQ29sdW1uU2V0IiwiY29sdW1ucyI6W3sidHlwZSI6IkNvbHVtbiIsIndpZHRoIjoic3RyZXRjaCIsIml0ZW1zIjpbeyJ0eXBlIjoiVGV4dEJsb2NrIiwidGV4dCI6IkxlbmEgZ2l2ZXMiLCJ3cmFwIjp0cnVlLCJzaXplIjoiU21hbGwiLCJpc1N1YnRsZSI6dHJ1ZX0seyJ0eXBlIjoiVGV4dEJsb2NrIiwidGV4dCI6IkZyaSAxOSBKdW5lIiwid3JhcCI6dHJ1ZSwid2VpZ2h0IjoiQm9sZGVyIiwic3BhY2luZyI6Ik5vbmUifSx7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiMTQ6MDAgdG8gMjI6MDAiLCJ3cmFwIjp0cnVlLCJzcGFjaW5nIjoiTm9uZSJ9XX0seyJ0eXBlIjoiQ29sdW1uIiwid2lkdGgiOiJzdHJldGNoIiwiaXRlbXMiOlt7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiWW91IHdvdWxkIGdpdmUiLCJ3cmFwIjp0cnVlLCJzaXplIjoiU21hbGwiLCJpc1N1YnRsZSI6dHJ1ZX0seyJ0eXBlIjoiVGV4dEJsb2NrIiwidGV4dCI6Ik1vbiAyMiBKdW5lIiwid3JhcCI6dHJ1ZSwid2VpZ2h0IjoiQm9sZGVyIiwic3BhY2luZyI6Ik5vbmUifSx7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiMDY6MDAgdG8gMTQ6MDAiLCJ3cmFwIjp0cnVlLCJzcGFjaW5nIjoiTm9uZSJ9XX1dfSx7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiXCJNeSBzaXN0ZXIgaXMgdmlzaXRpbmcgYW5kIGhlciB0cmFpbiBnZXRzIGluIGF0IGZvdXIuXCIiLCJ3cmFwIjp0cnVlLCJpc1N1YnRsZSI6dHJ1ZX0seyJ0eXBlIjoiSW5wdXQuVGV4dCIsImlkIjoibm90ZSIsImxhYmVsIjoiTWVzc2FnZSB0byBMZW5hIiwicGxhY2Vob2xkZXIiOiJPcHRpb25hbCIsIm1heExlbmd0aCI6MjAwfV0sImFjdGlvbnMiOlt7InR5cGUiOiJBY3Rpb24uU3VibWl0IiwidGl0bGUiOiJTd2FwIiwiZGF0YSI6eyJhbnN3ZXIiOiJzd2FwIn19LHsidHlwZSI6IkFjdGlvbi5TdWJtaXQiLCJ0aXRsZSI6IkknbGwgdGFrZSBpdCwgbm8gc3dhcCBuZWVkZWQiLCJkYXRhIjp7ImFuc3dlciI6InRha2UifX0seyJ0eXBlIjoiQWN0aW9uLlN1Ym1pdCIsInRpdGxlIjoiU29ycnksIG5vIiwiZGF0YSI6eyJhbnN3ZXIiOiJkZWNsaW5lIn19XX0) · [card.json](card.json)
+<!-- designer:end -->
+
+**Post it with:** "Post adaptive card and wait for a response", to the colleague.
+
+`answer` is `swap`, `take` or `decline`, and `note` holds the optional message.
+
+The middle button is there because people often say "just take Friday, I don't need Monday covered". With yes and no alone, that ends up in a separate chat.
+
+Microsoft [recommends](https://learn.microsoft.com/en-us/microsoftteams/platform/task-modules-and-cards/cards/design-effective-cards#anatomy) one to three buttons. If you need a fourth answer, use a list of choices like the one in the [event reply](../event-rsvp/).
+
+After a "swap", change the roster first and then tell Lena, in case the update fails.

@@ -1,0 +1,56 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "SharePoint is read-only on Saturday from 22:00 to 02:00",
+  "body": [
+    {
+      "type": "Container",
+      "style": "warning",
+      "bleed": true,
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Planned maintenance",
+          "wrap": true,
+          "weight": "Bolder"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Saturday 20 June, 22:00 to 02:00 CEST",
+          "wrap": true,
+          "spacing": "None"
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "SharePoint will be read-only",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder"
+    },
+    {
+      "type": "TextBlock",
+      "text": "You can open and download files. Saving, uploading and co-authoring will fail until 02:00.",
+      "wrap": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "Flows that write to a list will fail too. Turn them off before 22:00 or resubmit the failed runs on Sunday.",
+      "wrap": true
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.OpenUrl",
+      "title": "Status page",
+      "url": "https://status.contoso.com"
+    },
+    {
+      "type": "Action.OpenUrl",
+      "title": "Ask IT",
+      "url": "mailto:it@contoso.com"
+    }
+  ]
+}

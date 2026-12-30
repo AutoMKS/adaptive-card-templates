@@ -1,0 +1,17 @@
+# On-call handover
+
+Passes open issues to the next person on call and asks them to confirm.
+
+![On-call handover card](preview.png)
+
+<!-- designer:start -->
+[Open in designer](https://power.automks.com/adaptive-card-designer/#card=eyIkc2NoZW1hIjoiaHR0cDovL2FkYXB0aXZlY2FyZHMuaW8vc2NoZW1hcy9hZGFwdGl2ZS1jYXJkLmpzb24iLCJ0eXBlIjoiQWRhcHRpdmVDYXJkIiwidmVyc2lvbiI6IjEuNCIsImZhbGxiYWNrVGV4dCI6Ik9uLWNhbGwgZ29lcyBmcm9tIE1hcmNvIHRvIHlvdSBhdCAxODowMCIsImJvZHkiOlt7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiWW91IGFyZSBvbiBjYWxsIGZyb20gMTg6MDAiLCJ3cmFwIjp0cnVlLCJzaXplIjoiTGFyZ2UiLCJ3ZWlnaHQiOiJCb2xkZXIifSx7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiTWFyY28gaGFuZHMgb3ZlciB0byB5b3UgdW50aWwgV2VkbmVzZGF5IDE4OjAwLiIsIndyYXAiOnRydWUsInNwYWNpbmciOiJOb25lIiwiaXNTdWJ0bGUiOnRydWV9LHsidHlwZSI6IlRleHRCbG9jayIsInRleHQiOiJTdGlsbCBvcGVuIiwid3JhcCI6dHJ1ZSwid2VpZ2h0IjoiQm9sZGVyIn0seyJ0eXBlIjoiQ29udGFpbmVyIiwic3R5bGUiOiJlbXBoYXNpcyIsIml0ZW1zIjpbeyJ0eXBlIjoiVGV4dEJsb2NrIiwidGV4dCI6Ik5pZ2h0bHkgaW1wb3J0IGlzIHNsb3cgc2luY2UgTW9uZGF5Iiwid3JhcCI6dHJ1ZSwid2VpZ2h0IjoiQm9sZGVyIn0seyJ0eXBlIjoiVGV4dEJsb2NrIiwidGV4dCI6IlRha2VzIDUwIG1pbnV0ZXMsIG5vcm1hbGx5IDEyLiBPbmx5IHBhZ2Ugc29tZW9uZSBpZiBpdCBwYXNzZXMgMDI6MDAuIiwid3JhcCI6dHJ1ZSwic3BhY2luZyI6Ik5vbmUifV19LHsidHlwZSI6IkNvbnRhaW5lciIsInN0eWxlIjoiZW1waGFzaXMiLCJpdGVtcyI6W3sidHlwZSI6IlRleHRCbG9jayIsInRleHQiOiJDZXJ0aWZpY2F0ZSBmb3IgdGhlIHBhcnRuZXIgQVBJIiwid3JhcCI6dHJ1ZSwid2VpZ2h0IjoiQm9sZGVyIn0seyJ0eXBlIjoiVGV4dEJsb2NrIiwidGV4dCI6IlJlbmV3ZWQgdG9kYXkuIFdhdGNoIHRoZSBmaXJzdCBjYWxsIGF0IDA2OjE1LiIsIndyYXAiOnRydWUsInNwYWNpbmciOiJOb25lIn1dfSx7InR5cGUiOiJJbnB1dC5UZXh0IiwiaWQiOiJxdWVzdGlvbiIsImxhYmVsIjoiQW55dGhpbmcgdW5jbGVhcj8iLCJwbGFjZWhvbGRlciI6Ik1hcmNvIGdldHMgdGhpcyBiZWZvcmUgc2lnbmluZyBvZmYiLCJpc011bHRpbGluZSI6dHJ1ZSwibWF4TGVuZ3RoIjo1MDB9XSwiYWN0aW9ucyI6W3sidHlwZSI6IkFjdGlvbi5TdWJtaXQiLCJ0aXRsZSI6IkkgaGF2ZSBpdCIsImRhdGEiOnsiYW5zd2VyIjoiYWNjZXB0ZWQifX0seyJ0eXBlIjoiQWN0aW9uLlN1Ym1pdCIsInRpdGxlIjoiQ2FsbCBtZSBmaXJzdCIsImRhdGEiOnsiYW5zd2VyIjoiY2FsbCJ9fV19) · [card.json](card.json)
+<!-- designer:end -->
+
+**Post it with:** "Post adaptive card and wait for a response", to the person taking over.
+
+`answer` is `accepted` or `call`, and `question` holds the text if there is any.
+
+Every open issue is a grey box with a title and what to do about it. Copy the `Container` for more of them. To build the boxes in a flow, use a Select action that outputs one container per issue. Put its output into the `items` of a single `Container`, because a list inside `body` itself breaks the card.
+
+Set a timeout of `PT30M` and send the card to the team lead if [nobody answers](../../README.md#when-nobody-answers).

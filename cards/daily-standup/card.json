@@ -1,0 +1,49 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "Stand-up: three questions, two minutes",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Stand-up, Tuesday 16 June",
+      "wrap": true,
+      "size": "Medium",
+      "weight": "Bolder"
+    },
+    {
+      "type": "Input.Text",
+      "id": "yesterday",
+      "label": "What did you finish yesterday?",
+      "placeholder": "Merged the invoice import",
+      "isMultiline": true,
+      "maxLength": 500,
+      "isRequired": true,
+      "errorMessage": "One line is enough."
+    },
+    {
+      "type": "Input.Text",
+      "id": "today",
+      "label": "What are you on today?",
+      "placeholder": "Retry logic for the SFTP step",
+      "isMultiline": true,
+      "maxLength": 500,
+      "isRequired": true,
+      "errorMessage": "One line is enough."
+    },
+    {
+      "type": "Input.Text",
+      "id": "blocked",
+      "label": "Is anything in your way?",
+      "placeholder": "Leave empty if not",
+      "isMultiline": true,
+      "maxLength": 500
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Post my update"
+    }
+  ]
+}

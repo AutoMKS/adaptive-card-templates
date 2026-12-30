@@ -1,0 +1,60 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "Your loan laptop LT-0417 is due back on Friday",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Loan laptop due back",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder"
+    },
+    {
+      "type": "FactSet",
+      "facts": [
+        {
+          "title": "Device",
+          "value": "Surface Laptop, LT-0417"
+        },
+        {
+          "title": "Borrowed",
+          "value": "1 June"
+        },
+        {
+          "title": "Due",
+          "value": "Friday 19 June"
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "Bring it to the IT desk on floor 2 with its charger. Still need it? Pick a new date.",
+      "wrap": true
+    },
+    {
+      "type": "Input.Date",
+      "id": "newDate",
+      "label": "Keep it until",
+      "min": "2026-06-20",
+      "max": "2026-07-17"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "I'll return it on time",
+      "data": {
+        "answer": "return"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "Extend the loan",
+      "data": {
+        "answer": "extend"
+      }
+    }
+  ]
+}

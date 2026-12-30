@@ -1,0 +1,15 @@
+# Policy read and confirmed
+
+Shows what changed in a policy and records who confirmed it.
+
+![Policy read and confirmed card](preview.png)
+
+<!-- designer:start -->
+[Open in designer](https://power.automks.com/adaptive-card-designer/#card=eyIkc2NoZW1hIjoiaHR0cDovL2FkYXB0aXZlY2FyZHMuaW8vc2NoZW1hcy9hZGFwdGl2ZS1jYXJkLmpzb24iLCJ0eXBlIjoiQWRhcHRpdmVDYXJkIiwidmVyc2lvbiI6IjEuNCIsImZhbGxiYWNrVGV4dCI6IlBsZWFzZSByZWFkIHRoZSB1cGRhdGVkIHRyYXZlbCBwb2xpY3kgYnkgMzAgSnVuZSIsImJvZHkiOlt7InR5cGUiOiJUZXh0QmxvY2siLCJ0ZXh0IjoiVHJhdmVsIHBvbGljeSwgdmVyc2lvbiA0Iiwid3JhcCI6dHJ1ZSwic2l6ZSI6IkxhcmdlIiwid2VpZ2h0IjoiQm9sZGVyIn0seyJ0eXBlIjoiVGV4dEJsb2NrIiwidGV4dCI6IkFwcGxpZXMgZnJvbSAxIEp1bHkuIFRocmVlIHRoaW5ncyBjaGFuZ2VkOiIsIndyYXAiOnRydWV9LHsidHlwZSI6IkNvbnRhaW5lciIsInN0eWxlIjoiZW1waGFzaXMiLCJpdGVtcyI6W3sidHlwZSI6IlRleHRCbG9jayIsInRleHQiOiJUcmFpbnMgdW5kZXIgZm91ciBob3VycyBjb21lIGJlZm9yZSBmbGlnaHRzLiIsIndyYXAiOnRydWV9LHsidHlwZSI6IlRleHRCbG9jayIsInRleHQiOiJIb3RlbCBsaW1pdCBpcyBub3cgMTYwIEVVUiBhIG5pZ2h0LiIsIndyYXAiOnRydWV9LHsidHlwZSI6IlRleHRCbG9jayIsInRleHQiOiJSZWNlaXB0cyBhcmUgZHVlIHdpdGhpbiAxNCBkYXlzLCBpdCB1c2VkIHRvIGJlIDMwLiIsIndyYXAiOnRydWV9XX0seyJ0eXBlIjoiSW5wdXQuQ2hvaWNlU2V0IiwiaWQiOiJjb25maXJtZWQiLCJsYWJlbCI6IkNvbmZpcm1hdGlvbiIsImNob2ljZXMiOlt7InRpdGxlIjoiSSd2ZSByZWFkIHRoZSBwb2xpY3kiLCJ2YWx1ZSI6InJlYWQifV0sInN0eWxlIjoiZXhwYW5kZWQiLCJpc011bHRpU2VsZWN0Ijp0cnVlLCJpc1JlcXVpcmVkIjp0cnVlLCJlcnJvck1lc3NhZ2UiOiJUaWNrIHRoZSBib3ggdG8gY29uZmlybS4ifV0sImFjdGlvbnMiOlt7InR5cGUiOiJBY3Rpb24uT3BlblVybCIsInRpdGxlIjoiUmVhZCB0aGUgcG9saWN5IiwidXJsIjoiaHR0cHM6Ly9jb250b3NvLnNoYXJlcG9pbnQuY29tL3NpdGVzL2hyL3RyYXZlbC1wb2xpY3kifSx7InR5cGUiOiJBY3Rpb24uU3VibWl0IiwidGl0bGUiOiJDb25maXJtIn1dfQ) · [card.json](card.json)
+<!-- designer:end -->
+
+**Post it with:** "Post adaptive card and wait for a response", one card per person. [Answers from many people](../../README.md#answers-from-many-people) shows how to reach a whole department.
+
+The confirm button refuses to send until the box is ticked. The box is an `Input.ChoiceSet` with one choice, `isMultiSelect` and `isRequired`, and `confirmed` comes back as `read`.
+
+Save the response time and the policy version with each answer, or nobody will know next year which version Tom confirmed. All of this only records a click. Ask your auditors whether that is enough.

@@ -1,0 +1,88 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "On-call goes from Marco to you at 18:00",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "You are on call from 18:00",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Marco hands over to you until Wednesday 18:00.",
+      "wrap": true,
+      "spacing": "None",
+      "isSubtle": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "Still open",
+      "wrap": true,
+      "weight": "Bolder"
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Nightly import is slow since Monday",
+          "wrap": true,
+          "weight": "Bolder"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Takes 50 minutes, normally 12. Only page someone if it passes 02:00.",
+          "wrap": true,
+          "spacing": "None"
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Certificate for the partner API",
+          "wrap": true,
+          "weight": "Bolder"
+        },
+        {
+          "type": "TextBlock",
+          "text": "Renewed today. Watch the first call at 06:15.",
+          "wrap": true,
+          "spacing": "None"
+        }
+      ]
+    },
+    {
+      "type": "Input.Text",
+      "id": "question",
+      "label": "Anything unclear?",
+      "placeholder": "Marco gets this before signing off",
+      "isMultiline": true,
+      "maxLength": 500
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "I have it",
+      "data": {
+        "answer": "accepted"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "Call me first",
+      "data": {
+        "answer": "call"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "Poll: which day works for the retro?",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "One question",
+      "wrap": true,
+      "size": "Small",
+      "isSubtle": true
+    },
+    {
+      "type": "TextBlock",
+      "text": "Which day works for the retro?",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder",
+      "spacing": "None"
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "vote",
+      "label": "Pick every day you can make",
+      "choices": [
+        {
+          "title": "Tuesday, 14:00",
+          "value": "tue"
+        },
+        {
+          "title": "Wednesday, 10:00",
+          "value": "wed"
+        },
+        {
+          "title": "Thursday, 15:30",
+          "value": "thu"
+        }
+      ],
+      "style": "expanded",
+      "isMultiSelect": true,
+      "isRequired": true,
+      "errorMessage": "Pick at least one day."
+    },
+    {
+      "type": "TextBlock",
+      "text": "Closes today at 17:00.",
+      "wrap": true,
+      "size": "Small",
+      "isSubtle": true
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Vote"
+    }
+  ]
+}

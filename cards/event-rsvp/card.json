@@ -1,0 +1,71 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "Summer lunch on Thursday 18 June: please reply by Friday",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Summer lunch",
+      "wrap": true,
+      "size": "ExtraLarge",
+      "weight": "Bolder"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Thursday 18 June, 12:30 to 15:00",
+      "wrap": true,
+      "spacing": "None",
+      "color": "Accent"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Riverside terrace, ten minutes on foot from the office. We have to tell the kitchen by Friday.",
+      "wrap": true
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "attending",
+      "label": "Are you coming?",
+      "choices": [
+        {
+          "title": "Yes",
+          "value": "yes"
+        },
+        {
+          "title": "No",
+          "value": "no"
+        },
+        {
+          "title": "Don't know yet",
+          "value": "maybe"
+        }
+      ],
+      "style": "expanded",
+      "isRequired": true,
+      "errorMessage": "Pick one so we can count heads."
+    },
+    {
+      "type": "Input.Number",
+      "id": "guests",
+      "label": "People you bring along",
+      "min": 0,
+      "max": 3,
+      "value": 0,
+      "errorMessage": "Up to 3 guests."
+    },
+    {
+      "type": "Input.Text",
+      "id": "diet",
+      "label": "Anything the kitchen should know",
+      "placeholder": "Vegetarian, nut allergy...",
+      "maxLength": 200
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Send reply"
+    }
+  ]
+}

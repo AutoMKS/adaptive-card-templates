@@ -1,0 +1,67 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "Please read the updated travel policy by 30 June",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Travel policy, version 4",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Applies from 1 July. Three things changed:",
+      "wrap": true
+    },
+    {
+      "type": "Container",
+      "style": "emphasis",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Trains under four hours come before flights.",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "Hotel limit is now 160 EUR a night.",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "Receipts are due within 14 days, it used to be 30.",
+          "wrap": true
+        }
+      ]
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "confirmed",
+      "label": "Confirmation",
+      "choices": [
+        {
+          "title": "I've read the policy",
+          "value": "read"
+        }
+      ],
+      "style": "expanded",
+      "isMultiSelect": true,
+      "isRequired": true,
+      "errorMessage": "Tick the box to confirm."
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.OpenUrl",
+      "title": "Read the policy",
+      "url": "https://contoso.sharepoint.com/sites/hr/travel-policy"
+    },
+    {
+      "type": "Action.Submit",
+      "title": "Confirm"
+    }
+  ]
+}

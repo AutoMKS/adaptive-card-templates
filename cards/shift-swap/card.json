@@ -1,0 +1,108 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "Lena asks if you can take her shift on Friday",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Can you take a shift?",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder"
+    },
+    {
+      "type": "ColumnSet",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "Lena gives",
+              "wrap": true,
+              "size": "Small",
+              "isSubtle": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "Fri 19 June",
+              "wrap": true,
+              "weight": "Bolder",
+              "spacing": "None"
+            },
+            {
+              "type": "TextBlock",
+              "text": "14:00 to 22:00",
+              "wrap": true,
+              "spacing": "None"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "You would give",
+              "wrap": true,
+              "size": "Small",
+              "isSubtle": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "Mon 22 June",
+              "wrap": true,
+              "weight": "Bolder",
+              "spacing": "None"
+            },
+            {
+              "type": "TextBlock",
+              "text": "06:00 to 14:00",
+              "wrap": true,
+              "spacing": "None"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "\"My sister is visiting and her train gets in at four.\"",
+      "wrap": true,
+      "isSubtle": true
+    },
+    {
+      "type": "Input.Text",
+      "id": "note",
+      "label": "Message to Lena",
+      "placeholder": "Optional",
+      "maxLength": 200
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Swap",
+      "data": {
+        "answer": "swap"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "I'll take it, no swap needed",
+      "data": {
+        "answer": "take"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "Sorry, no",
+      "data": {
+        "answer": "decline"
+      }
+    }
+  ]
+}

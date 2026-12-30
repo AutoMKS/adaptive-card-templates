@@ -1,0 +1,81 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.4",
+  "fallbackText": "How did we do with ticket INC-2087?",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "We closed your ticket",
+      "wrap": true,
+      "size": "Large",
+      "weight": "Bolder"
+    },
+    {
+      "type": "FactSet",
+      "facts": [
+        {
+          "title": "Ticket",
+          "value": "INC-2087"
+        },
+        {
+          "title": "About",
+          "value": "Docking station not detected"
+        },
+        {
+          "title": "Closed by",
+          "value": "Sam Okafor"
+        }
+      ]
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "rating",
+      "label": "How did it go?",
+      "choices": [
+        {
+          "title": "5 - Fixed, and quickly",
+          "value": "5"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "3 - Fixed, but it took a while",
+          "value": "3"
+        },
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "1 - Still broken",
+          "value": "1"
+        }
+      ],
+      "style": "expanded",
+      "isRequired": true,
+      "errorMessage": "Choose a number first."
+    },
+    {
+      "type": "Input.Text",
+      "id": "comment",
+      "label": "What should we do differently?",
+      "placeholder": "Optional",
+      "isMultiline": true,
+      "maxLength": 500
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Send feedback"
+    },
+    {
+      "type": "Action.OpenUrl",
+      "title": "Open the ticket",
+      "url": "https://contoso.sharepoint.com/sites/it/tickets"
+    }
+  ]
+}
